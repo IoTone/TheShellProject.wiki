@@ -1,0 +1,1 @@
+We use libsodium to accomplish cryptographic operations.
