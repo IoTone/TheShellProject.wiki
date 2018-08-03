@@ -23,4 +23,16 @@ TODO: write up steps to generate the private key
 
 ## Addresses
 
-TODO
+Transactions and wallets have addresses.  We need a standard way to handle addressing.
+
+Please reference details of NEM addressing: https://docs.nem.io/en/address-components
+
+Let's borrow the best parts of this for the time being as an approach.  Please define an address struct that handles this format:
+
+The address of an account is a base-32 encoded triplet consisting of:
+
+    network byte: is it an address on the testnet or the mainnet?
+    160-bit hash of the public key
+    4 byte checksum, for detection of mistyped addresses
+
+NEM's address api is defined here: https://www.nem.ninja/org.nem.core/org/nem/core/model/Address.html
