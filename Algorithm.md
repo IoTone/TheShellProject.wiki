@@ -1,6 +1,6 @@
 # Overview
 
-This is a general overview of the Shell Project's major Alogrithms as they relate to blockchain.  We borrow heavily from NEM's initial release and specification.  This section will reference the algorithms and even lines of code if needed to describe implementation and provide references.
+This is a general overview of the Shell Project's major Algorithms as they relate to blockchain.  We borrow heavily from NEM's initial release and specification.  This section will reference the algorithms and even lines of code if needed to describe implementation and provide references.
 
 ## References
 
