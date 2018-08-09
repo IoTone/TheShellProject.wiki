@@ -18,9 +18,11 @@ This section covers the fundamental building block of keypair generation.
 * 1 - Generate random bytes into an array of fixed length;
 * 2 - Convert the array into a hexadecimal string;
 
+Note : All the outputs uses SHA256, instead of SHA512 as in NEM's original work.
+
 ### Private Key
 
-TODO: write up steps to generate the private key
+Private keys can vary from 64 to 66 hexadecimal characters (starting with 00 in the case of 66 length).
 
 ## Addresses
 
@@ -37,3 +39,7 @@ The address of an account is a base-32 encoded triplet consisting of:
     4 byte checksum, for detection of mistyped addresses
 
 NEM's address api is defined here: https://www.nem.ninja/org.nem.core/org/nem/core/model/Address.html
+
+## Accounts
+
+TODO: Describe accounts details once keypair and address is ok.
