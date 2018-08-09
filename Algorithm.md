@@ -24,6 +24,10 @@ Note : All the outputs uses SHA256, instead of SHA512 as in NEM's original work.
 
 Private keys can vary from 64 to 66 hexadecimal characters (starting with 00 in the case of 66 length).
 
+According to NEM private key reference in https://docs.nem.io/en/nem-sdk/private-key#6-1-create-private-keys, there are 4 ways to creating private keys :
+
+** 1 - 
+
 ## Addresses
 
 Transactions and wallets have addresses.  We need a standard way to handle addressing.
