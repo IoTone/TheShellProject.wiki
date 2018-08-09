@@ -26,13 +26,13 @@ Private keys can vary from 64 to 66 hexadecimal characters (starting with 00 in 
 
 According to NEM private key reference in https://docs.nem.io/en/nem-sdk/private-key#6-1-create-private-keys, there are 4 ways to creating private keys :
 
-#### Create private keys
+#### 1 - Create private keys
 
-#### Create keypairs 
+#### 2 - Create keypairs 
 
-#### Sign with keypair
+#### 3 - Sign with keypair
 
-#### Verify a signature
+#### 4 - Verify a signature
 
 ## Addresses
 
