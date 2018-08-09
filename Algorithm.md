@@ -37,7 +37,16 @@ According to NEM private key reference in https://docs.nem.io/en/nem-sdk/private
 
 ### Code coverage
 
-Referecing https://github.com/QuantumMechanics/NEM-sdk/blob/master/src/crypto/keyPair.js, the following pseudo-code shows the flow of operations to generate keypairs :
+Referencing https://github.com/QuantumMechanics/NEM-sdk/blob/master/src/crypto/keyPair.js, the following pseudo-code shows the flow of operations to generate keypairs :
+
+    var keypair = 
+    var hash = 
+
+    function convertHex() {
+    
+    }
+
+
 ## Addresses
 
 Transactions and wallets have addresses.  We need a standard way to handle addressing.
