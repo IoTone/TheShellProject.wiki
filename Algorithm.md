@@ -15,7 +15,8 @@ This section covers the fundamental building block of keypair generation.
 
 ### Public Key
 
-TODO: write up steps to generate the public key
+* 1 - Generate random bytes into an array of fixed length;
+* 2 - Convert the array into a hexadecimal string;
 
 ### Private Key
 
