@@ -41,8 +41,11 @@ There are 4 choices to generate private keys, being :
     * On recent Linux kernels, the getrandom system call is used
     * On other Unices, the /dev/urandom device is used
     * If none of these options can safely be used, custom implementations can easily be hooked.
-
+   
+    ```
     ubyte[] rBytes;
+
+    ```
 #### 2 - Create keypairs 
 
 #### 3 - Sign with keypair
