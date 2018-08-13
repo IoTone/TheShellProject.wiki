@@ -27,7 +27,11 @@ Private keys can vary from 64 to 66 hexadecimal characters (starting with 00 in 
 According to NEM private key reference in https://docs.nem.io/en/nem-sdk/private-key#6-1-create-private-keys, there are 4 ways to creating private keys :
 
 #### 1 - Create private keys
+There are 4 choices to generate private keys, being : 
 
+    1.1 - Type yourself 64 bit random hexadecimal string.
+
+  1.2 - 
 #### 2 - Create keypairs 
 
 #### 3 - Sign with keypair
