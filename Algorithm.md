@@ -42,10 +42,9 @@ There are 4 choices to generate private keys, being :
     * On other Unices, the /dev/urandom device is used
     * If none of these options can safely be used, custom implementations can easily be hooked.
     
-    ```dlang
     ubyte[] rBytes;
 
-   ```
+   
 
     
 #### 2 - Create keypairs 
