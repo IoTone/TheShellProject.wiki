@@ -29,10 +29,20 @@ According to NEM private key reference in https://docs.nem.io/en/nem-sdk/private
 #### 1 - Create private keys
 There are 4 choices to generate private keys, being : 
 
-    1.1 - Type yourself 64 bit random hexadecimal string.
+    1.1 - Type yourself 64 random hexadecimal string.
 
+    1.2 - Use included PRNG (pseudo-random number generator):
     
-    1.2 - 
+    Regarding the use of libsodium library for cryptography, there is native calls of random number generators, as 
+    described in https://download.libsodium.org/doc/generating_random_data : 
+    
+    * On Windows systems, the RtlGenRandom() function is used
+    * On OpenBSD and Bitrig, the arc4random() function is used
+    * On recent Linux kernels, the getrandom system call is used
+    * On other Unices, the /dev/urandom device is used
+    * If none of these options can safely be used, custom implementations can easily be hooked.
+
+    ubyte[] rBytes;
 #### 2 - Create keypairs 
 
 #### 3 - Sign with keypair
