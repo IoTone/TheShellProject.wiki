@@ -31,7 +31,8 @@ There are 4 choices to generate private keys, being :
 
     1.1 - Type yourself 64 bit random hexadecimal string.
 
-  1.2 - 
+    
+    1.2 - 
 #### 2 - Create keypairs 
 
 #### 3 - Sign with keypair
