@@ -49,6 +49,15 @@ There are 4 choices to generate private keys, being :
     
 #### 2 - Create keypairs 
 
+In NEM's structure and terms, key pairs holds representation for accounts keys (private, secret and public) to assign data or transactions.
+
+##### Parameters 
+
+| Name | Type | Description |
+|------|------|-------------|
+| hexData | String | 64 or 66 hexadecimal characters |
+
+
 #### 3 - Sign with keypair
 
 #### 4 - Verify a signature
