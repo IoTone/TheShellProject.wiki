@@ -93,4 +93,11 @@ NEM's address api is defined here: https://www.nem.ninja/org.nem.core/org/nem/co
 
 ## Accounts
 
-TODO: Describe accounts details once keypair and address is ok.
+In NEM's structure and architecture, accounts are generated from the combination of public and private Ed25519 keypairs, which has mutable state once transactions are validated and accepted by the network.
+
+### Account state
+
+Accounts has in it's state the following items :
+
+* Account balance
+* Number of harvested blocks
