@@ -101,3 +101,8 @@ Accounts has in it's state the following items :
 
 * Account balance
 * Number of harvested blocks
+* Height of the first transaction that referenced the account
+* List of multisig accounts and list of cosignatories
+* Information about delegated account status
+* Importance and NCD (Nearly Completely Decomposable) aware rank
+* Vested balance (crucial for PoI)
