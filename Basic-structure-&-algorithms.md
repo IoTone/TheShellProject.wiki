@@ -82,9 +82,11 @@ Signatures can be verified when having the signer public key, the data being sig
 
 ##### Parameters
 
-|----- |------|-------------|
 | Name | Type | Description |
 |------|------|-------------|
+|publicKey|string|The signer public key|
+|data|string|The data that were signed|
+|signature|string|The signature of the data|
 
 
 
