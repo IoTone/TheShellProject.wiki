@@ -69,7 +69,7 @@ In NEM's structure and terms, key pairs holds representation for accounts keys (
 
 Transactions relies on signing them with the keyPair object, such as any data segment.
 
-### Example
+##### Example
 
     ubyte[] signature;
     
@@ -78,6 +78,13 @@ Transactions relies on signing them with the keyPair object, such as any data se
 
 #### 4 - Verify a signature
 
+Signatures can be verified when having the signer public key, the data being signed and the signature itself.
+
+##### Parameters
+
+|----- |------|-------------|
+| Name | Type | Description |
+|------|------|-------------|
 
 
 
