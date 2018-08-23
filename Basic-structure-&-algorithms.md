@@ -58,6 +58,13 @@ In NEM's structure and terms, key pairs holds representation for accounts keys (
 | hexData | String | 64 or 66 hexadecimal characters |
 
 
+### Example
+
+    ubyte[] privateKey = "aaaaaaaabbbbbbbbeeeeeeedddddx0861111111";
+
+    ubyte[] keyPair = generateKeyPair(privateKey);
+    
+
 #### 3 - Sign with keypair
 
 #### 4 - Verify a signature
