@@ -67,7 +67,18 @@ In NEM's structure and terms, key pairs holds representation for accounts keys (
 
 #### 3 - Sign with keypair
 
+Transactions relies on signing them with the keyPair object, such as any data segment.
+
+### Example
+
+    ubyte[] signature;
+    
+    keyPair(signature);
+
+
 #### 4 - Verify a signature
+
+
 
 
 ### Code coverage
